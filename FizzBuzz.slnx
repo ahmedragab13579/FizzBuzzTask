@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Application/">
+    <Project Path="FizzBuzz/FizzBuzz.csproj" />
+  </Folder>
+  <Folder Name="/src/Tests/">
+    <Project Path="FizzBuzzTest/FizzBuzzTest.csproj" />
+  </Folder>
+</Solution>
